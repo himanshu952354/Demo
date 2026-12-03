@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CA Portal - Book Search</title>
+</head>
+<body>
+    <h1>CA Portal</h1>
+    <h2>Book Search</h2>
+
+    <input type="text" id="search"
+           placeholder="Enter book name">
+
+    <button onclick="searchBook()">Search</button>
+
+    <p id="result"></p>
+
+    <script>
+        function searchBook() {
+            let book = document.getElementById("search").value;
+
+            document.getElementById("result").innerText =
+                book ? "Searching for: " + book : "Enter a book name";
+        }
+    </script>
+</body>
+</html>
